@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Drop_XXIII.css">
+    <title>Drop_XXI</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="logo">Drop_XXI</h1>
+        <nav class="menu_XXI">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="Creador.html" class="activo">Creador</a>
+            <a href="Contacto.html">Contacto</a>
+            <button class="btn-carrito" id="btn-carrito">Carrito (<span id="contador">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="creador">
+        <section class="perfil">
+            <img src="Imagenes/foto.jpeg" alt="Foto de Anderson" class="foto-perfil"></div>
+            <div>
+                <h2>Dennis Anderson Aguirre Jacobo</h2>
+                <p class="rol">Estudiante de Ingeniería en Sistemas · Web Trainee & Ciberseguridad.</p>
+                <p>Enfocado en construir bases sólidas en desarrollo web, SQL y seguridad informatica para aportar en proyectos reales.</p>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <h2>Habilidades</h2>
+            <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>VS Code</span><span>SQL</span>
+            </div>
+        </section>
+
+        <section class="bloque">
+            <h2>Proyecto: Drop_XXI</h2>
+            <p>Tienda en línea de ropa urbana con catálogo de productos y carrito de compras que envía el pedido por WhatsApp.</p>
+        </section>
+    </main>
+
+    <aside class="panel-carrito" id="panel-carrito" hidden>
+        <h2>Tu carrito</h2>
+        <ul id="lista-carrito"></ul>
+        <p class="total-carrito" id="total-carrito">Total: Q0.00</p>
+        <button class="btn-whatsapp" id="pedir-whatsapp">Pedir por WhatsApp</button>
+        <button class="btn-vaciar" id="vaciar-carrito">Vaciar carrito</button>
+        <button class="btn-cerrar" id="cerrar-carrito">Cerrar</button>
+    </aside>
+
+    <footer class="Redes_Drop_XXI">
+        <div>
+            <a href="https://www.facebook.com" target="_blank"><img src="Imagenes/Facebook.jpg" alt="Facebook" width="60" height="60"></a>
+            <a href="https://www.instagram.com" target="_blank"><img src="Imagenes/Instagram.jpg" alt="Instagram" width="60" height="60"></a>
+        </div>
+        <p>&copy; 2026 - Sitio creado por Anderson</p>
+    </footer>
+
+    <script src="carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+    <html lang="es">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <link rel="stylesheet" href="Drop_XXII.css">
+            <title>Drop_XXI</title>
+        </head>
+
+        <body>
+            <header class="header">
+                <h1 class="logo">Drop_XXI</h1>
+
+                <nav class="menu_XXI">
+                    <a href="index.html">Inicio</a>
+                    <a href="productos.html">Productos</a>
+                    <a href="Creador.html">Creador</a>
+                    <a href="Contacto.html">Contacto</a>    
+                    <button class="btn-carrito" id="btn-carrito">Carrito (<span id="contador">0</span>)</button>
+                </nav>
+            </header>
+
+        <main class="contenedor-productos">
+
+            <div class="carta">
+                <img src="Imagenes/Gorra.jpg" alt="Imagen">
+                <h2>Gorra</h2>
+                <p>Q55.99</p>
+                <button class="boton-compra" data-nombre = "Gorra" data-precio="55.99">Comprar</button> 
+            </div>
+
+            <div class="carta">
+                <img src="Imagenes/Playera.jpg" alt="imagen">
+                <h2>Playera</h2>
+                <p>Q100.00</p>
+                <button class="boton-compra" data-nombre = "Playera" data-precio="100.00">Comprar</button>
+            </div>
+
+            <div class="carta">
+                <img src="Imagenes/Sudadera.jpg" alt="imagen">
+                <h2>Sudadera</h2>
+                <p>Q150.00</p>
+                <button class="boton-compra" data-nombre ="Sudadera" data-precio="150.00">Comprar</button>
+            </div>
+
+            <div class="carta">
+                <img src="Imagenes/Pants.jpg" alt="imagen">
+                <h2>Pants</h2>
+                <p>Q150.00</p>
+                <button class="boton-compra" data-nombre ="Pants" data-precio="150.00">Comprar</button>
+            </div>
+        </div>
+
+    </main>
+            
+    <aside class="panel-carrito" id="panel-carrito" hidden>
+    <h2>Tu carrito</h2>
+    <ul id="lista-carrito"></ul>
+    <p class="total-carrito" id="total-carrito">Total: Q0.00</p>
+    <button class="btn-whatsapp" id="pedir-whatsapp">Pedir por WhatsApp</button>
+    <button class="btn-vaciar" id="vaciar-carrito">Vaciar carrito</button>
+    <button class="btn-cerrar" id="cerrar-carrito">Cerrar</button>
+</aside>
+
+            <footer class="Redes_Drop_XXI">
+                <div>
+                    <a href="https://www.facebook.com" target="_blank">
+                    <img src="imagenes/Facebook.jpg" alt="Facebook"
+                    width="60px" height="60px">
+                    </a>
+
+                    <a href="https://www.instagram.com" target="_blank">
+                    <img src="imagenes/Instagram.jpg" alt="Instagram"
+                    width="60px" height="60px">
+                    </a>
+                </div>
+                <p>&copy; 2026 - Sitio creado por Anderson </p>
+            </footer>
+
+            <script src="carrito.js"></script>
+        </body>
+    </html>

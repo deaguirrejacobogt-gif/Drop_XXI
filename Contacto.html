@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Drop_XXIIII.css">
+    <title>Drop_XXI</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="logo">Drop_XXI</h1>
+        <nav class="menu_XXI">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="Creador.html">Creador</a>
+            <a href="Contacto.html" class="activo">Contacto</a>
+            <button class="btn-carrito" id="btn-carrito">Carrito (<span id="contador">0</span>)</button>
+        </nav>
+    </header>
+
+    <main class="creador">
+        <section class="bloque">
+            <h2>Contacto</h2>
+            <p>¿Tienes un proyecto, una oportunidad o una duda? Escríbeme y te respondo por WhatsApp.</p>
+
+            <form id="form-contacto" class="formulario">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" required></textarea>
+
+                <button type="submit" class="btn-whatsapp">Enviar por WhatsApp</button>
+            </form>
+        </section>
+
+        <section class="bloque">
+            <h2>Otros medios</h2>
+            <div class="tags">
+            <a href="https://wa.me/502" tarjet="_blank">WhatsApp</a>
+            <a href="https://github.com/TU_USUARIO" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/in/TU_USUARIO" target="_blank">LingekIn</a>
+            </div>
+        </section>
+    </main>
+
+    <aside class="panel-carrito" id="panel-carrito" hidden>
+        <h2>Tu carrito</h2>
+        <ul id="lista-carrito"></ul>
+        <p class="total-carrito" id="total-carrito">Total: Q0.00</p>
+        <button class="btn-whatsapp" id="pedir-whatsapp">Pedir por WhatsApp</button>
+        <button class="btn-vaciar" id="vaciar-carrito">Vaciar carrito</button>
+        <button class="btn-cerrar" id="cerrar-carrito">Cerrar</button>
+    </aside>
+
+    <footer class="Redes_Drop_XXI">
+        <div>
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="Imagenes/Facebook.jpg" alt="Facebook" width="60" height="60">
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="Imagenes/Instagram.jpg" alt="Instagram" width="60" height="60">
+            </a>
+        </div>
+        <p>&copy; 2026 - Sitio creado por Anderson</p>
+    </footer>
+
+    <script src="carrito.js"></script>
+    <script>
+        document.getElementById("form-contacto").addEventListener("submit", function (e) {
+            e.preventDefault();
+            const nombre = document.getElementById("nombre").value.trim();
+            const mensaje = document.getElementById("mensaje").value.trim();
+            const texto = "Hola, soy " + nombre + ". " + mensaje;
+            window.open("https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(texto), "_blank");
+        });
+    </script>
+</body>
+</html>
